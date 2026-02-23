@@ -1,0 +1,126 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Times New Roman',Times,serif;
+    margin:0;
+    background:#eef2f7;
+    display:flex;
+    justify-content:center;
+    padding:40px 0;
+    color:#1b2a41;
+}
+
+/* ===== HOJA PRINCIPAL ===== */
+main.contenedor{
+    background:#ffffff;
+    width:210mm;             
+    min-height:297mm;         
+    padding:50px;
+    border-radius:12px;
+}
+
+
+/* ===== ENCABEZADO ===== */
+.header{
+    text-align:center;
+    background:linear-gradient(135deg,#0f3460,#16213e);
+    color:#ffffff;
+    padding:40px 20px;
+    border-radius:12px;
+}
+
+.header img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #ffffff;
+    margin-bottom:20px;
+}
+
+.header h1{
+    margin:0;
+    font-size:28px;
+    letter-spacing:1px;
+}
+
+.header h2{
+    margin-top:8px;
+    font-size:16px;
+    color:#cbd5e1;
+}
+
+/* ===== SECCIONES ===== */
+section{
+    margin-bottom:30px;
+}
+
+h3{
+    border-bottom:2px solid #0f3460;
+    padding-bottom:6px;
+    margin-bottom:15px;
+    font-size:18px;
+    color:#0f3460;
+}
+
+p, li{
+    line-height:1.6; /* espacio entre lineas del párrafo */
+}
+
+
+
+/*  RESPONSIVE CELULAR  */
+@media(max-width:768px){ /* Se activa cuando la pantalla es menor a 768px */
+
+    body{
+        padding:20px 0;
+    }
+
+    main.contenedor{
+        padding:25px;
+        min-height:auto;
+        border-radius:0;
+    }
+
+    .header{
+        border-radius:0; 
+    }
+
+}
+
+/*  CONFIGURACIÓN PARA IMPRESIÓN  */
+@media print{
+
+    body{
+        background:white;
+        padding:0;
+        -webkit-print-color-adjust:exact;
+        print-color-adjust:exact; /* Obliga al navegador a respetar los colores reales */
+    }
+
+    main.contenedor{
+        width:100%;
+        max-width:100%;
+        min-height:auto;
+        border-radius:0;
+        padding:20mm;
+    }
+
+    .header{
+        background:#0f3460 !important; /* fuerza azul sólido al imprimir */
+        color:#ffffff !important;
+    }
+
+    h3{
+        color:#0f3460 !important;
+        border-bottom:2px solid #0f3460 !important;
+    }
+
+
+    @page{
+        size:A4;
+        margin:0;
+    }
+}
